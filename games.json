@@ -1,6 +1,7 @@
 {
   "version": 1,
   "games": [
+    { "name": "Notepad", "exes": ["Notepad.exe"] },
     { "name": "Forza Horizon 6", "exes": ["ForzaHorizon6.exe"] },
     { "name": "Zenless Zone Zero", "exes": ["ZenlessZoneZero.exe"] },
     { "name": "Roblox", "exes": ["RobloxPlayerBeta.exe"] },
